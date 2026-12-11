@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Footfall Counter banner" width="100%"/>
+<img width="1157" height="289" alt="Screenshot 2026-12-11 112729" src="https://github.com/user-attachments/assets/f98ad5cd-c2a3-480c-9d7c-fe51a91abea9" />
 
 <br/>
 
@@ -39,7 +39,7 @@ Footfall Counter counts people **entering** and **leaving** a space from a video
 This is what each frame of the saved video looks like: green boxes with track IDs, the blue counting line, and the black ENTRY / EXIT panel in the top-left corner.
 
 <div align="center">
-<img src="assets/sample_output.svg" alt="Sample annotated frame" width="92%"/>
+<img width="1735" height="810" alt="Screenshot 2026-12-10 151005" src="https://github.com/user-attachments/assets/e3cfc6d7-2eaa-4a4c-b4f8-4abf0ab87cde" />
 </div>
 
 > The image above is an **illustrative mock-up** drawn to match the script's overlay, not a screenshot of real footage. Drop your own screenshot into `assets/` once you have run the counter on a real video.
@@ -49,7 +49,7 @@ This is what each frame of the saved video looks like: green boxes with track ID
 ## 🧰 Tech stack
 
 <div align="center">
-<img src="assets/tech_stack.svg" alt="Tech stack" width="100%"/>
+<img width="1160" height="499" alt="Screenshot 2026-12-11 112826" src="https://github.com/user-attachments/assets/66b75c52-3580-4504-8fae-776f47138a71" />
 </div>
 
 | Layer | Tool | Version | Used for |
@@ -68,7 +68,8 @@ This is what each frame of the saved video looks like: green boxes with track ID
 ## 🗺️ Workflow
 
 <div align="center">
-<img src="assets/workflow.svg" alt="End-to-end workflow" width="100%"/>
+<img width="1164" height="392" alt="Screenshot 2026-12-11 113025" src="https://github.com/user-attachments/assets/ac6ffb91-3b70-4031-b2f1-38c2fe93c3b8" />
+
 </div>
 
 ### 1️⃣ Set up
@@ -132,7 +133,7 @@ Weights download into `Models/` on first use (internet needed once). Press `q` i
 ## ⚙️ How it works
 
 <div align="center">
-<img src="assets/pipeline.svg" alt="Per-frame pipeline" width="100%"/>
+<img width="1168" height="543" alt="Screenshot 2026-12-11 112711" src="https://github.com/user-attachments/assets/63c31f5e-79d3-4a13-a2c7-1c3c568d7719" />
 </div>
 
 On every frame the script calls:
@@ -147,7 +148,7 @@ model.track(frame, conf=..., classes=[0], tracker="bytetrack.yaml",
 ### 📐 Counting logic
 
 <div align="center">
-<img src="assets/counting_logic.svg" alt="Counting logic" width="100%"/>
+<img width="1170" height="492" alt="Screenshot 2026-12-11 112743" src="https://github.com/user-attachments/assets/bde9a7e5-939f-4718-8456-5b4065442300" />
 </div>
 
 For a line from `p1` to `p2` and a box centre `(x, y)`:
